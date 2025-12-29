@@ -1,0 +1,30 @@
+body{
+    margin: 0;
+    background: rgb(6, 138, 12);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#verticalBtns{
+    display: flex;
+    flex-direction: column;
+}
+
+button{
+    border: none;
+    border-radius: 5px;
+    padding: 5px 5px 7px 5px;
+    margin: 2px;
+    cursor: pointer;
+}
+button:hover{
+    background: black;
+}
+#networkCanvas{
+    background: blue;
+    border-radius: 10px;
+}
+#carCanvas{
+    background: #373737;
+}
